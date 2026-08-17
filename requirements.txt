@@ -1,0 +1,8 @@
+streamlit>=1.36
+pypdf>=4.2
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy>=1.26
+python-dotenv>=1.0
+groq>=0.9
+openai>=1.40
